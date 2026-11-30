@@ -1,49 +1,50 @@
 
-<!-- PROFESSIONAL BANNER -->
+<!-- BANNER PROFESIONAL -->
 
 <p align="center">
   <img src="./Mar%C3%ADa%20Fernanda%20Le%C3%B3n_%20QA%20y%20Soporte%20IT.png" width="100%" alt="María Fernanda León | QA Tester & IT Support Specialist"/>
 </p>
 
-## About Me
+## Sobre mí
 
-Hi, I'm María Fernanda León, a QA Tester and IT Support Specialist with over 5 years of professional experience in corporate IT environments.
+Soy QA Tester Junior y especialista en soporte técnico IT, con más de cinco años de experiencia profesional en entornos tecnológicos corporativos.
 
-My background includes **Microsoft 365 administration, identity and access management, IT service management, technical troubleshooting and process automation.**
+Mi trayectoria incluye **administración de Microsoft 365, gestión de identidades y accesos, soporte técnico L1/L2, gestión de servicios IT, resolución de incidencias y automatización de procesos.**
 
-I have completed the QA Engineering Bootcamp at TripleTen, developing hands-on experience in functional testing, REST API testing, test case design, defect reporting and test automation.
+He completado el Bootcamp de QA Engineering en TripleTen, adquiriendo experiencia mediante proyectos de pruebas funcionales, testing manual, validación de API REST, diseño de casos de prueba, reporte de defectos y automatización de pruebas.
 
-I combine my IT administration experience with analytical thinking, structured problem-solving and a user-focused approach to software quality.
+Combino mi experiencia en soporte y administración IT con un enfoque analítico, orientado a la calidad del software, la resolución de problemas y la experiencia del usuario.
 
-**Open to remote opportunities in Quality Assurance, IT Support and Microsoft 365 Administration.**
+**Disponible para oportunidades remotas en QA Testing, soporte técnico IT y administración de Microsoft 365.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maria_Fernanda_Leon-7952A8?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-fernanda-leon-rico/)
 
 ---
 
-## 📂 Featured Projects
+## 📂 Proyectos destacados
 
-Selected projects developed during my QA Engineering training, demonstrating software testing, analytical thinking, technical documentation and test automation skills.
+Portafolio de proyectos desarrollados durante mi formación en QA Engineering, orientados a la validación de software, el diseño de pruebas, la documentación técnica y la automatización.
 
 <table>
 <tr>
 <td colspan="2">
 
 <a href="https://github.com/mafeleon03-arch/urban-routes-qa-testing">
-<img src="https://raw.githubusercontent.com/mafeleon03-arch/urban-routes-qa-testing/main/assets/banner.png" width="100%" alt="Urban Routes QA Project"/>
+<img src="https://raw.githubusercontent.com/mafeleon03-arch/urban-routes-qa-testing/main/assets/banner.png" width="100%" alt="Proyecto Urban Routes"/>
 </a>
 
-<h3>01. Urban Routes — Manual & Functional Testing</h3>
+<h3>01. Urban Routes — Testing Manual y Funcional</h3>
 
-Functional testing of a web application focused on vehicle booking, payment methods, driving license validation and responsive design.
+Validación funcional de una aplicación web de movilidad, incluyendo la reserva de vehículos, métodos de pago, validación de permisos de conducir y diseño responsive.
 
-<strong>Project scope:</strong>
+<strong>Alcance del proyecto:</strong>
 
 <ul>
-<li>Test case design and execution.</li>
-<li>Functional and cross-browser testing.</li>
-<li>Requirements and UI validation.</li>
-<li>Defect reporting and testing documentation.</li>
+<li>Diseño y ejecución de casos de prueba.</li>
+<li>Pruebas funcionales y de compatibilidad entre navegadores.</li>
+<li>Validación de requisitos y diseños de interfaz.</li>
+<li>Identificación, documentación y reporte de defectos.</li>
+<li>Documentación de resultados de pruebas.</li>
 </ul>
 
 <img src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white"/>
@@ -54,7 +55,7 @@ Functional testing of a web application focused on vehicle booking, payment meth
 <br><br>
 
 <a href="https://github.com/mafeleon03-arch/urban-routes-qa-testing">
-<img src="https://img.shields.io/badge/View_Project-7952A8?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ver_Proyecto-7952A8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -66,9 +67,9 @@ Functional testing of a web application focused on vehicle booking, payment meth
 
 <h3>02. Urban Grocers</h3>
 
-<strong>Software Testing & Automation</strong>
+<strong>Testing y automatización</strong>
 
-<p>QA training project focused on software validation and automated testing using Python.</p>
+<p>Proyecto de validación de software y automatización de pruebas utilizando Python.</p>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Software_Testing-7952A8?style=flat"/>
@@ -76,7 +77,7 @@ Functional testing of a web application focused on vehicle booking, payment meth
 <br><br>
 
 <a href="https://github.com/mafeleon03-arch/qa-project-Urban-Grocers-app-es">
-<img src="https://img.shields.io/badge/View_Project-7952A8?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ver_Proyecto-7952A8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -85,9 +86,9 @@ Functional testing of a web application focused on vehicle booking, payment meth
 
 <h3>03. API Stand Tests</h3>
 
-<strong>REST API Testing</strong>
+<strong>Testing de API REST</strong>
 
-<p>API testing project focused on request and response validation using Python.</p>
+<p>Proyecto de pruebas de API orientado a la validación de solicitudes y respuestas mediante Python.</p>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/REST_API-7952A8?style=flat"/>
@@ -95,7 +96,7 @@ Functional testing of a web application focused on vehicle booking, payment meth
 <br><br>
 
 <a href="https://github.com/mafeleon03-arch/api_stand_tests">
-<img src="https://img.shields.io/badge/View_Project-7952A8?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ver_Proyecto-7952A8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -105,79 +106,83 @@ Functional testing of a web application focused on vehicle booking, payment meth
 
 <p align="center">
 <a href="https://github.com/mafeleon03-arch?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_Repositories-594078?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ver_Todos_Los_Repositorios-594078?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 
 ---
 
-## 🛠️ Technical Toolkit
+## 🛠️ Herramientas y tecnologías
 
-### Quality Assurance & Software Testing
+### Quality Assurance y Testing de Software
 
 ![Postman](https://img.shields.io/badge/Postman-API_Testing-FF6C37?style=flat&logo=postman&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-Defect_Tracking-0052CC?style=flat&logo=jira&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-UI_Validation-A259FF?style=flat&logo=figma&logoColor=white)
 ![Chrome DevTools](https://img.shields.io/badge/Chrome_DevTools-Web_Testing-4285F4?style=flat&logo=googlechrome&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-333333?style=flat&logo=json&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-Foundations-7952A8?style=flat)
-![HTTP](https://img.shields.io/badge/HTTP-Foundations-526078?style=flat)
+![REST API](https://img.shields.io/badge/REST_API-Fundamentos-7952A8?style=flat)
+![HTTP](https://img.shields.io/badge/HTTP-Fundamentos-526078?style=flat)
 
-Functional testing, requirements validation, test case design, API testing and defect reporting.
+Pruebas funcionales, validación de requisitos, diseño y ejecución de casos de prueba, testing de API y documentación de defectos.
 
-### Test Automation & Development
+### Automatización de pruebas y desarrollo
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
 ![Requests](https://img.shields.io/badge/Requests-3776AB?style=flat)
 ![PyCharm](https://img.shields.io/badge/PyCharm-339B66?style=flat&logo=pycharm&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-Foundations-43B02A?style=flat&logo=selenium&logoColor=white)
-![Git](https://img.shields.io/badge/Git-Foundations-F05032?style=flat&logo=git&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-Fundamentos-43B02A?style=flat&logo=selenium&logoColor=white)
+![Git](https://img.shields.io/badge/Git-Fundamentos-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-Hands-on experience through QA Engineering training projects, including automated API testing and web testing fundamentals.
+Experiencia adquirida mediante proyectos formativos de QA Engineering, incluyendo automatización de pruebas de API y fundamentos de automatización web.
 
-### Microsoft 365 Administration
+### Administración de Microsoft 365
 
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365-Administration-D83B01?style=flat)
-![Exchange](https://img.shields.io/badge/Exchange-Mailbox_Management-0078D4?style=flat)
-![SharePoint](https://img.shields.io/badge/SharePoint-Site_%26_Permissions_Management-038387?style=flat)
-![OneDrive](https://img.shields.io/badge/OneDrive-Storage_%26_Recovery-0078D4?style=flat)
-![Microsoft Teams](https://img.shields.io/badge/Microsoft_Teams-Administration-6264A7?style=flat)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-Administración-D83B01?style=flat)
+![Exchange](https://img.shields.io/badge/Exchange_Admin_Center-0078D4?style=flat)
+![SharePoint](https://img.shields.io/badge/SharePoint-038387?style=flat)
+![OneDrive](https://img.shields.io/badge/OneDrive-0078D4?style=flat)
+![Microsoft Teams](https://img.shields.io/badge/Microsoft_Teams-6264A7?style=flat)
 
-**Professional experience:**
+**Experiencia profesional:**
 
-- User provisioning and deprovisioning.
-- Microsoft 365 license management.
-- User and shared mailbox administration.
-- Mailbox permissions and email forwarding.
-- Distribution list management.
-- Email troubleshooting.
-- Microsoft Teams administration.
-- SharePoint site and document library management.
-- OneDrive storage, synchronization and file recovery.
-- Corporate data transfer during employee offboarding.
+- Creación, modificación y eliminación de usuarios corporativos.
+- Asignación y retirada de licencias de Microsoft 365.
+- Creación y administración de buzones de correo.
+- Gestión de buzones compartidos y permisos.
+- Administración de listas de distribución.
+- Configuración de redireccionamiento de correo.
+- Resolución de incidencias de envío y recepción.
+- Administración de equipos y usuarios de Microsoft Teams.
+- Creación de sitios y bibliotecas de documentos en SharePoint.
+- Gestión de permisos y accesos a documentos.
+- Administración de almacenamiento de OneDrive.
+- Resolución de incidencias de sincronización.
+- Recuperación de archivos eliminados.
+- Transferencia de información durante la baja de empleados.
 
-### Identity & Access Management
+### Gestión de identidades y accesos (IAM)
 
-![Active Directory](https://img.shields.io/badge/Active_Directory-User_Administration-0078D4?style=flat)
-![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-Foundations-0078D4?style=flat)
-![Azure Portal](https://img.shields.io/badge/Azure_Portal-Foundations-0078D4?style=flat)
-![MFA](https://img.shields.io/badge/MFA-Authentication-7952A8?style=flat)
+![Active Directory](https://img.shields.io/badge/Active_Directory-Administración-0078D4?style=flat)
+![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-Fundamentos-0078D4?style=flat)
+![Azure Portal](https://img.shields.io/badge/Azure_Portal-Fundamentos-0078D4?style=flat)
+![MFA](https://img.shields.io/badge/MFA-Autenticación-7952A8?style=flat)
 
-**Professional experience:**
+**Experiencia profesional:**
 
-- User account creation and management.
-- Password resets and account unlocking.
-- Security group management.
-- Organizational Unit (OU) management.
-- Windows domain join.
-- Access and permission management.
-- Multifactor authentication configuration.
-- Authentication method recovery.
-- User session revocation.
+- Creación y administración de cuentas de usuario.
+- Restablecimiento de contraseñas y desbloqueo de cuentas.
+- Administración de grupos de seguridad.
+- Gestión de unidades organizativas (OU).
+- Incorporación de equipos al dominio corporativo.
+- Gestión de permisos y accesos.
+- Configuración de autenticación multifactor (MFA).
+- Restablecimiento de métodos de autenticación.
+- Revocación de sesiones de usuarios.
 
-### IT Service Management & CRM
+### Gestión de servicios IT (ITSM) y CRM
 
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-43866D?style=flat)
 ![BMC Remedy](https://img.shields.io/badge/BMC_Remedy-F28C28?style=flat)
@@ -188,99 +193,132 @@ Hands-on experience through QA Engineering training projects, including automate
 ![Siebel CRM](https://img.shields.io/badge/Siebel_CRM-C74634?style=flat)
 ![ITIL](https://img.shields.io/badge/ITIL-Service_Management-7952A8?style=flat)
 
-Incident and service request management, SLA monitoring, ticket prioritization, escalation, resolution and technical documentation.
+**Experiencia profesional:**
 
-### Infrastructure & Technical Support
+- Gestión de incidencias y solicitudes de servicio.
+- Clasificación y priorización de tickets según impacto y urgencia.
+- Seguimiento de acuerdos de nivel de servicio (SLA).
+- Escalamiento de incidencias a otros niveles de soporte.
+- Seguimiento, resolución y cierre de tickets.
+- Documentación de procedimientos y soluciones técnicas.
+- Atención y soporte a usuarios corporativos.
 
-![Windows](https://img.shields.io/badge/Windows-Administration-0078D4?style=flat)
-![Windows Server](https://img.shields.io/badge/Windows_Server-Foundations-0078D4?style=flat)
+### Infraestructura y soporte técnico
+
+![Windows](https://img.shields.io/badge/Windows-Administración-0078D4?style=flat)
+![Windows Server](https://img.shields.io/badge/Windows_Server-Fundamentos-0078D4?style=flat)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat)
 ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-526078?style=flat)
 ![DNS](https://img.shields.io/badge/DNS-Troubleshooting-526078?style=flat)
 ![VPN](https://img.shields.io/badge/VPN-594078?style=flat)
 ![RDP](https://img.shields.io/badge/Remote_Desktop-7952A8?style=flat)
-![PaperCut MF](https://img.shields.io/badge/PaperCut_MF-Administration-59A52C?style=flat)
+![PaperCut MF](https://img.shields.io/badge/PaperCut_MF-Administración-59A52C?style=flat)
 ![TeamViewer](https://img.shields.io/badge/TeamViewer-0E8EE9?style=flat&logo=teamviewer&logoColor=white)
 ![AnyDesk](https://img.shields.io/badge/AnyDesk-EF443B?style=flat&logo=anydesk&logoColor=white)
 
-Windows installation and configuration, corporate software support, network troubleshooting, remote assistance, hardware diagnostics and printer administration.
+**Experiencia profesional:**
 
-### Microsoft Power Platform & Process Automation
+- Instalación y configuración de sistemas operativos Windows.
+- Instalación y soporte de aplicaciones corporativas.
+- Diagnóstico de incidencias de hardware y software.
+- Resolución de problemas de conectividad, DNS e IP.
+- Diagnóstico de incidencias de VPN.
+- Configuración de conexiones de escritorio remoto (RDP).
+- Gestión de accesos a carpetas compartidas.
+- Configuración de impresoras en red.
+- Administración de servicios y colas de impresión mediante PaperCut MF.
+- Asistencia técnica remota y presencial.
+
+### Microsoft Power Platform y automatización de procesos
 
 ![Power Automate](https://img.shields.io/badge/Power_Automate-Workflow_Automation-4866D9?style=flat)
-![Power Apps](https://img.shields.io/badge/Power_Apps-Foundations-742774?style=flat)
-![Power BI](https://img.shields.io/badge/Power_BI-Foundations-C69B12?style=flat)
+![Power Apps](https://img.shields.io/badge/Power_Apps-Fundamentos-742774?style=flat)
+![Power BI](https://img.shields.io/badge/Power_BI-Fundamentos-C69B12?style=flat)
 
-Previous professional experience creating workflows with Power Automate and integrating SharePoint. Currently refreshing automation skills.
+Experiencia profesional previa en la creación de flujos de trabajo con Power Automate e integración con SharePoint.
 
-### Databases & Reporting
+Actualmente reforzando conocimientos de automatización de procesos y herramientas de Microsoft Power Platform.
+
+### Bases de datos y gestión de información
 
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat)
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat)
 
-SQL queries, data validation and spreadsheet management.
+Consultas SQL, validación de datos y gestión de información mediante hojas de cálculo.
 
-### Enterprise Applications & Documentation
+### Aplicaciones empresariales y documentación
 
-![SAP](https://img.shields.io/badge/SAP-Foundations-0070B8?style=flat&logo=sap&logoColor=white)
+![SAP](https://img.shields.io/badge/SAP-Fundamentos-0070B8?style=flat&logo=sap&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-333333?style=flat&logo=notion&logoColor=white)
 ![Google Drive](https://img.shields.io/badge/Google_Drive-4285F4?style=flat&logo=googledrive&logoColor=white)
 
 ---
 
-## 🎯 Core Competencies
+## 🎯 Competencias técnicas
 
-| Quality Assurance | IT Administration & Support |
+| Quality Assurance | Administración y soporte IT |
 | :--- | :--- |
-| Manual & Functional Testing | Level 1 & Level 2 Technical Support |
-| REST API Testing | Microsoft 365 Administration |
-| Test Case Design & Execution | Exchange Mailbox Administration |
-| Requirements & UI Validation | Identity & Access Management |
-| Cross-Browser & Responsive Testing | User Lifecycle Management |
-| Defect Reporting & Documentation | License & Permission Management |
-| Test Automation Fundamentals | Incident & Service Request Management |
-| Test Results Documentation | SLA Monitoring & Escalation |
-| Analytical Problem-Solving | Network & System Troubleshooting |
-| Software Quality Validation | Workflow Automation |
+| Testing manual y funcional | Soporte técnico L1/L2 |
+| Testing de API REST | Administración de Microsoft 365 |
+| Diseño y ejecución de casos de prueba | Administración de Exchange |
+| Validación de requisitos e interfaces | Gestión de identidades y accesos |
+| Pruebas Cross-Browser y Responsive | Gestión del ciclo de vida de usuarios |
+| Reporte y documentación de defectos | Administración de licencias y permisos |
+| Fundamentos de automatización de pruebas | Gestión de incidencias y solicitudes |
+| Documentación de resultados | Seguimiento de SLA y escalamiento |
+| Pensamiento analítico | Diagnóstico de redes y sistemas |
+| Validación de calidad del software | Automatización de procesos |
 
 ---
 
-## 💼 Professional Background
+## 💼 Experiencia profesional
 
-| Role | Company |
-| :--- | :--- |
-| IT Support Technician — Service Desk L1/L2 | Confiar Cooperativa Financiera |
-| IT Support Technician — Help Desk L1 | Prebel S.A. |
-| Technical Support Advisor | Tigo-UNE |
-
-Over 5 years of professional experience supporting corporate users, managing incidents, administering Microsoft services and troubleshooting technical environments.
-
----
-
-## 🎓 Education & Certifications
-
-| Education | Institution | Year |
+| Cargo | Empresa | Periodo |
 | :--- | :--- | :--- |
-| QA Engineering Bootcamp | TripleTen | 2026 |
-| Technical Support Fundamentals | Coursera | 2022 |
-| Technical Studies in Information Systems | Universidad de Ibagué | 2013 |
+| Técnica de soporte IT — Service Desk L1/L2 | Confiar Cooperativa Financiera | 2022 – 2024 |
+| Técnica de soporte IT — Help Desk L1 | Prebel S.A. | 2020 – 2022 |
+| Asesora de soporte técnico | Tigo-UNE | 2017 – 2020 |
+
+Más de cinco años de experiencia profesional en soporte a usuarios corporativos, administración de servicios Microsoft, gestión de incidencias y resolución de problemas en entornos tecnológicos.
 
 ---
 
-## 📫 Contact
+## 🎓 Formación y certificaciones
 
-Open to remote opportunities in:
+| Formación | Institución | Año |
+| :--- | :--- | :--- |
+| Bootcamp QA Engineering | TripleTen | 2026 |
+| Fundamentos de soporte técnico | Coursera | 2022 |
+| Formación técnica en sistemas | Universidad de Ibagué | 2013 |
 
-- Software Quality Assurance.
-- IT Support L1/L2.
-- Microsoft 365 Administration.
-- IT Service Management.
+---
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-7952A8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-fernanda-leon-rico/)
+## 🌐 Idiomas
+
+![Español](https://img.shields.io/badge/Español-Nativo-7952A8?style=flat)
+![Inglés](https://img.shields.io/badge/Inglés-En_formación-9871C7?style=flat)
+
+Actualmente estudiando inglés para ampliar mis oportunidades profesionales y fortalecer mi comunicación en entornos tecnológicos internacionales.
+
+---
+
+## 📫 Contacto
+
+Disponible para oportunidades remotas en:
+
+- QA Tester Junior.
+- Software Testing.
+- Soporte técnico IT L1/L2.
+- Service Desk y Help Desk.
+- Administración de Microsoft 365.
+- Gestión de identidades y accesos.
+- Gestión de servicios IT.
+
+[![LinkedIn](https://img.shields.io/badge/Contactar_en_LinkedIn-7952A8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-fernanda-leon-rico/)
 
 ---
 
 <p align="center">
-  <i>Turning technical challenges into quality solutions.</i>
+  <i>Transformando desafíos tecnológicos en soluciones de calidad.</i>
 </p>
 
