@@ -1,4 +1,3 @@
-
 <!-- BANNER PROFESIONAL -->
 
 <p align="center">
@@ -315,7 +314,7 @@ Disponible para oportunidades remotas en:
 - Gestión de servicios IT.
 
 [![LinkedIn](https://img.shields.io/badge/Contactar_en_LinkedIn-7952A8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-fernanda-leon-rico/)
-
+🌐 [Portafolio profesional QA](https://maria-fernanda-leon-qa.lovable.app)
 ---
 
 <p align="center">
